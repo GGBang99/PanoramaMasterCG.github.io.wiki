@@ -4,10 +4,7 @@
 
 <head>
 
-<meta charset="UTF-8">
 
-<title>PanoramaMasterCG - 360度视频播放器</title>  
-<title>PanoramaMasterCG - 360 Video Player</title>
 
 </head>
 
